@@ -6,6 +6,8 @@ This tool exists to give traders a quick economic read that points to the dollar
 
 
 ## Example Output
+Each line shows one release’s score, counted more for the bigger releases. The last two lines show the overall result as a percentage and a label.
+
 ```
 CPI YoY --> 3 Bullish
 NFP --> -3 Bearish
