@@ -23,7 +23,7 @@ Overall bias: Neutral
 The program currently runs on sample data, and its scores are informational only and not financial advice.
 
 ## How to run it
-Copy the code from release_scorer_1.py, paste it into your IDE and run it.
+Copy the code from `release_scorer_1.py`, paste it into your IDE and run it.
 
 ## The CSV file
 Column order: `name, actual, forecast, personality, rating`
